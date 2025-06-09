@@ -1,1 +1,1 @@
-Welcome to the EnoPM.BetterVanilla wiki!
+[CosmeticsCompiler](CosmeticsCompiler-‐-Getting-started)
