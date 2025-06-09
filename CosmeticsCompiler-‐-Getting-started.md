@@ -8,7 +8,7 @@ It takes individual image files representing various cosmetic components (e.g., 
 views) and compiles them into a spritesheet JSON map. This map describes how the different frames and resources are
 structured and can be reused by other tools or directly by the CosmeticsCompiler bundler.
 
-[_Discover **cosmetic spritesheet generation**_](#)
+[_Discover **cosmetic spritesheet generation**_](🧰-CosmeticsCompiler-‐-Spritesheet)
 
 
 ***
