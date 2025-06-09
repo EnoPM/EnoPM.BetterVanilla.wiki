@@ -5,8 +5,8 @@ views) and compiles them into a spritesheet JSON map. This map describes how the
 structured and can be reused by other tools or directly by the CosmeticsCompiler bundler.
 
 ## 🖼️ Spritesheet types
-- [x] [Hat](#hat-spritesheet)
-- [x] [Visor](#visor-spritesheet)
+- [x] [Hat](#-hat-spritesheet)
+- [x] [Visor](#-visor-spritesheet)
 - [ ] Create a cosmetic nameplate spritesheet
 - [ ] Create a cosmetic skin spritesheet
 - [ ] Create a cosmetic pet spritesheet
