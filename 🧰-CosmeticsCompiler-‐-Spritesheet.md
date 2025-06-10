@@ -5,12 +5,13 @@ views) and compiles them into a spritesheet JSON map. This map describes how the
 structured and can be reused by other tools or directly by the CosmeticsCompiler bundler.
 
 ## 🖼️ Spritesheet types
-- [x] [Hat](#-hat-spritesheet)
-- [x] [Visor](#-visor-spritesheet)
-- [x] [Nameplate](#-nameplate-spritesheet)
+- [x] [Hat](#-hats)
+- [x] [Visor](#visors)
+- [x] [Nameplate](#nameplates)
 - [ ] Skin
 - [ ] Pet
 
+# Hats
 ## 🎩 Hat spritesheet
 ### ⌨️ Command: `create-hat-spritesheet`
 > This command compiles hat components into a PNG spritesheet and a JSON definition file that maps all animations and
@@ -51,6 +52,7 @@ CosmeticsCompiler.exe create-hat-spritesheet \
 | No       | `--front-animation-frames` | Path to PNG file | List of main animation frame sprites                                         |
 | No       | `--back-animation-frames`  | Path to PNG file | List of rear animation frame sprites                                         |
 
+# Visors
 ## 🕶️ Visor spritesheet
 ### ⌨️ Command: `create-visor-spritesheet`
 > This command compiles visor components into a PNG spritesheet and a JSON definition file that maps all animations and
@@ -86,6 +88,7 @@ CosmeticsCompiler.exe create-visor-spritesheet \
 | No       | `--front-animation-frames` | Path to PNG file | List of main animation frame sprites                                         |
 | No       | `--back-animation-frames`  | Path to PNG file | List of rear animation frame sprites                                         |
 
+# Nameplates
 ## 🪧 Nameplate spritesheet
 ### ⌨️ Command: `create-nameplate-spritesheet`
 > This command compiles nameplate components into a PNG spritesheet and a JSON definition file that maps all animations and
