@@ -13,7 +13,8 @@ CosmeticsCompiler.exe bundle \
   --output "path/to/bundle.cosmetics" \
   --compression \
   --hats "path/to/hat1.json" "path/to/hat2.json" \
-  --visors "path/to/visor1.json" "path/to/visor2.json"
+  --visors "path/to/visor1.json" "path/to/visor2.json" \
+  --nameplates "path/to/nameplate1.json" "path/to/nameplate2.json"
 ```
 
 ### 🛠️ Options:
@@ -24,3 +25,4 @@ CosmeticsCompiler.exe bundle \
 | No       | `--compression` | boolean                       | If set, compresses the bundle using Brotli |
 | No       | `--hats`        | Path to JSON spritesheet file | Paths to hat JSON spritesheet              |
 | No       | `--visors`      | Path to JSON spritesheet file | Paths to visor JSON spritesheet            |
+| No       | `--nameplates`  | Path to JSON spritesheet file | Paths to nameplate JSON spritesheet        |
