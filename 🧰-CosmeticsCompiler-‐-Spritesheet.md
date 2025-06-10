@@ -7,7 +7,7 @@ structured and can be reused by other tools or directly by the CosmeticsCompiler
 ## 🖼️ Spritesheet types
 - [x] [Hat](#-hat-spritesheet)
 - [x] [Visor](#-visor-spritesheet)
-- [ ] Nameplate
+- [x] [Nameplate](#-nameplate-spritesheet)
 - [ ] Skin
 - [ ] Pet
 
@@ -75,13 +75,38 @@ CosmeticsCompiler.exe create-visor-spritesheet \
 | Required | Option                     | Type             | Description                                                                  |
 |----------|----------------------------|------------------|------------------------------------------------------------------------------|
 | Yes      | `--main-resource`          | Path to PNG file | Main front-facing sprite                                                     |
-| Yes      | `--name` `-n`              | string           | Hat name                                                                     |
+| Yes      | `--name` `-n`              | string           | Visor name                                                                   |
 | Yes      | `--output` `-o`            | Directory path   | Directory in which will be output `[name].png` and `[name].spritesheet.json` |
 | No       | `--author`                 | string           | Name of the author of the hat                                                |
-| No       | `--adaptive`               | boolean          | Whether the hat matches the player's colors                                  |
-| No       | `--no-visors`              | boolean          | Whether the hat is incompatible with visors                                  |
+| No       | `--adaptive`               | boolean          | Whether the visor matches the player's colors                                |
+| No       | `--no-visors`              | boolean          | Whether the visor is incompatible with visors                                |
 | No       | `--flip-resource`          | Path to PNG file | Flipped front sprite                                                         |
-| No       | `--back-resource`          | Path to PNG file | Rear view of the hat                                                         |
+| No       | `--back-resource`          | Path to PNG file | Rear view of the visor                                                       |
 | No       | `--climb-resource`         | Path to PNG file | Hat sprite used while climbing                                               |
 | No       | `--front-animation-frames` | Path to PNG file | List of main animation frame sprites                                         |
 | No       | `--back-animation-frames`  | Path to PNG file | List of rear animation frame sprites                                         |
+
+## 🕶️ Nameplate spritesheet
+### ⌨️ Command: `create-nameplate-spritesheet`
+> This command compiles nameplate components into a PNG spritesheet and a JSON definition file that maps all animations and
+> views.
+
+### 💻 Usage:
+```shell
+CosmeticsCompiler.exe create-nameplate-spritesheet \
+  --name "My custom nameplate" \
+  --author "My author name" \
+  --main-resource "path/to/main.png" \
+  --adaptive \
+  --output "path/to/output/directory"
+```
+
+### 🛠️ Options:
+
+| Required | Option                     | Type             | Description                                                                  |
+|----------|----------------------------|------------------|------------------------------------------------------------------------------|
+| Yes      | `--main-resource`          | Path to PNG file | Main front-facing sprite                                                     |
+| Yes      | `--name` `-n`              | string           | Nameplate name                                                               |
+| Yes      | `--output` `-o`            | Directory path   | Directory in which will be output `[name].png` and `[name].spritesheet.json` |
+| No       | `--author`                 | string           | Name of the author of the nameplate                                          |
+| No       | `--adaptive`               | boolean          | Whether the nameplate matches the player's colors                            |
