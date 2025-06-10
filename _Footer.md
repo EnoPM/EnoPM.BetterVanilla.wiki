@@ -1,0 +1,3 @@
+- [Getting started with CosmeticsCompiler](CosmeticsCompiler-‐-Getting-started)
+- [Generate spritesheet with CosmeticsCompiler](🧰-CosmeticsCompiler-‐-Spritesheet)
+- [Compile file to cosmetics bundle with CosmeticsCompiler](🧰-CosmeticsCompiler-‐-Bundle-compilation)
