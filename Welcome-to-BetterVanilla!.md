@@ -1,1 +1,3 @@
-### [🧰 CosmeticsCompiler Wiki – Command‐line Tool](CosmeticsCompiler-‐-Getting-started)
+### [🧰 CosmeticsCompiler Wiki – Getting started](🧰-CosmeticsCompiler-‐-Spritesheet)
+- [🧰 CosmeticsCompiler Wiki – Spritesheet](🧰-CosmeticsCompiler-‐-Spritesheet)
+- [🧰 CosmeticsCompiler Wiki – Bundle](🧰-CosmeticsCompiler-‐-Bundle)
