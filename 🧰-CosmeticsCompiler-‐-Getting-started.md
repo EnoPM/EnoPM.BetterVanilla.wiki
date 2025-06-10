@@ -1,4 +1,4 @@
-# 🧰 CosmeticsCompiler – Command‐line Tool
+# CosmeticsCompiler – Command‐line Tool
  **CosmeticsCompiler** is a command-line tool designed to streamline the creation and packaging of custom cosmetics for Among Us. It enables mod developers to preprocess and bundle custom cosmetic components (like hats and visors) into optimized, compressed binary files that can be loaded at runtime by the **CosmeticsPlugin**.
 
 ## 🔍 What It Does
