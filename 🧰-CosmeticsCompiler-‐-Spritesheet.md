@@ -5,7 +5,7 @@ views) and compiles them into a spritesheet JSON map. This map describes how the
 structured and can be reused by other tools or directly by the CosmeticsCompiler bundler.
 
 ## 🖼️ Spritesheet types
-- [x] [Hat](#-hats)
+- [x] [Hat](#hats)
 - [x] [Visor](#visors)
 - [x] [Nameplate](#nameplates)
 - [ ] Skin
