@@ -17,4 +17,4 @@ structured and can be reused by other tools or directly by the CosmeticsCompiler
 It collects one or more cosmetic definition files (spritesheet maps) and all their associated image files, then packages
 them into a single compressed binary bundle. This bundle is optimized for runtime usage and can be loaded by the **CosmeticsPlugin** to display custom hats and visors in the game.
 
-[_Discover **Cosmetics bundle compilation**_](🧰-CosmeticsCompiler-‐-Bundle-compilation)
+[_Discover **Cosmetics bundle compilation**_](🧰-CosmeticsCompiler-–-Bundle-compilation)
