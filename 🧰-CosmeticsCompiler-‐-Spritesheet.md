@@ -86,7 +86,7 @@ CosmeticsCompiler.exe create-visor-spritesheet \
 | No       | `--front-animation-frames` | Path to PNG file | List of main animation frame sprites                                         |
 | No       | `--back-animation-frames`  | Path to PNG file | List of rear animation frame sprites                                         |
 
-## 🕶️ Nameplate spritesheet
+## 🪧 Nameplate spritesheet
 ### ⌨️ Command: `create-nameplate-spritesheet`
 > This command compiles nameplate components into a PNG spritesheet and a JSON definition file that maps all animations and
 > views.
