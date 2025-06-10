@@ -7,9 +7,9 @@ structured and can be reused by other tools or directly by the CosmeticsCompiler
 ## 🖼️ Spritesheet types
 - [x] [Hat](#-hat-spritesheet)
 - [x] [Visor](#-visor-spritesheet)
-- [ ] Create a cosmetic nameplate spritesheet
-- [ ] Create a cosmetic skin spritesheet
-- [ ] Create a cosmetic pet spritesheet
+- [ ] Nameplate
+- [ ] Skin
+- [ ] Pet
 
 ## 🎩 Hat spritesheet
 ### ⌨️ Command: `create-hat-spritesheet`
