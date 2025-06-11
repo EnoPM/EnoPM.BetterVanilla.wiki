@@ -6,4 +6,4 @@
 ## 🖼️ Cosmetics templates
 
 ![Player front layer](https://github.com/EnoPM/EnoPM.BetterVanilla/blob/master/Images/PlayerTemplate.png)
-![PLayer climb image](https://github.com/EnoPM/EnoPM.BetterVanilla/blob/master/Images/PlayerTemplate_Climb.png)
+![PLayer climb layer](https://github.com/EnoPM/EnoPM.BetterVanilla/blob/master/Images/PlayerTemplate_Climb.png)
