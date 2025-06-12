@@ -3,21 +3,17 @@
 
 ## 🔍 What It Does
 
-### Cosmetic spritesheet generation
+### [Cosmetic spritesheet generation](#cosmetic-spritesheet-generation-1)
 It takes individual image files representing various cosmetic components (e.g., walking animations, flip views, climb
 views) and compiles them into a spritesheet JSON map. This map describes how the different frames and resources are
 structured and can be reused by other tools or directly by the CosmeticsCompiler bundler.
 
-[_Discover **cosmetic spritesheet generation**_](#cosmetic-spritesheet-generation-1)
-
 
 ***
 
-### Cosmetics bundle compilation
+### [Cosmetics bundle compilation](#cosmetics-bundle-compilation-1)
 It collects one or more cosmetic definition files (spritesheet maps) and all their associated image files, then packages
 them into a single compressed binary bundle. This bundle is optimized for runtime usage and can be loaded by the **CosmeticsPlugin** to display custom hats, visors and nameplates in the game.
-
-[_Discover **Cosmetics bundle compilation**_](#cosmetics-bundle-compilation-1)
 
 ***
 
