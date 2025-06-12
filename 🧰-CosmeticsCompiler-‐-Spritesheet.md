@@ -81,7 +81,7 @@ CosmeticsCompiler.exe create-visor-spritesheet \
 | Yes      | `--output` `-o`            | Directory path   | Directory in which will be output `[name].png` and `[name].spritesheet.json` |
 | No       | `--author`                 | string           | Name of the author of the hat                                                |
 | No       | `--adaptive`               | boolean          | Whether the visor matches the player's colors                                |
-| No       | `--behind-hat              | boolean          | Whether the visor is rendered behind the player's hat                        |
+| No       | `--behind-hat`             | boolean          | Whether the visor is rendered behind the player's hat                        |
 | No       | `--flip-resource`          | Path to PNG file | Flipped front sprite                                                         |
 | No       | `--back-resource`          | Path to PNG file | Rear view of the visor                                                       |
 | No       | `--climb-resource`         | Path to PNG file | Hat sprite used while climbing                                               |
