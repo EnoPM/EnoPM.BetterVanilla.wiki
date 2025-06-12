@@ -1,5 +1,5 @@
 ## ✨BetterVanilla - Enhanced Among Us vanilla experience
-- [Installation instructions](#) / [Instructions d'installation](#)
+- [Installation instructions](#) / [Instructions d'installation](BetterVanilla-‐-Installation-manuelle)
 
 ## 🧰 CosmeticsCompiler - Command line tool
 - [Getting started](🧰-CosmeticsCompiler-‐-Getting-started)
