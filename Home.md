@@ -4,4 +4,4 @@
 
 # 🧰 CosmeticsCompiler - Command line tool
 ## 🧰 [Documentation](🧰-CosmeticsCompiler)
-## [Cosmetics templates](🖼-Cosmetics-templates)
+## 🖼 [Cosmetics templates](🖼-Cosmetics-templates)
