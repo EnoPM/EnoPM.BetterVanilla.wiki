@@ -2,6 +2,8 @@
 ## ✨ [[Français] Installation manuelle](🧩[Français]-BetterVanilla#-installation-manuelle)
 ## ✨ [[English] Manual installation](#)
 
+***
+
 # 🧰 CosmeticsCompiler - Command line tool
 ## 🧰 [Documentation](🧰-CosmeticsCompiler)
 ## 🖼 [Cosmetics templates](🖼-Cosmetics-templates)
