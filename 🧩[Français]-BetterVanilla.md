@@ -1,4 +1,4 @@
-# 🧩 Tutoriel d'installation manuelle de BetterVanilla pour Among Us
+# 🧩 Installation manuelle
 
 ## Étape 1 – Télécharger BepInEx
 1. Rendez-vous sur le site officiel des builds de BepInEx : https://builds.bepinex.dev/projects/bepinex_be
