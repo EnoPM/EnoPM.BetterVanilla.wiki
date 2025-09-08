@@ -105,7 +105,6 @@ CosmeticsCompiler.exe create-visor-spritesheet \
 | No       | `--back-resource`          | Path to PNG file | Rear view of the visor                                                       |
 | No       | `--climb-resource`         | Path to PNG file | Hat sprite used while climbing                                               |
 | No       | `--front-animation-frames` | Path to PNG file | List of main animation frame sprites                                         |
-| No       | `--back-animation-frames`  | Path to PNG file | List of rear animation frame sprites                                         |
 
 # Nameplates
 ## 🪧 Nameplate spritesheet
